@@ -11,6 +11,9 @@ class StringUtilsTest(unittest.TestCase):
         self.assertTrue(is_palindrome("racecar"))
         self.assertFalse(is_palindrome("hello"))
 
+    def test_title_case(self):
+        self.assertEqual(title_case("hello world"), "Hello World")
+
 
 if __name__ == "__main__":
     unittest.main()
